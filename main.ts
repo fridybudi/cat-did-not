@@ -1,4 +1,4 @@
-// cat-did-not: one square picture — a calm cat, a tipped mug, total innocence.
+// cat-did-not: one square picture — a calm cat, a tipped mug, total innocence, zero remorse.
 // The artwork (cat.png, 1024x1024) is drawn by generate-cat.py with Pillow;
 // this entrypoint hands it in as /output/entry.png.
 import { copyFileSync, mkdirSync } from 'node:fs';
